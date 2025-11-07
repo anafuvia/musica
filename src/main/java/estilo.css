@@ -1,0 +1,76 @@
+body {
+ font-family: "Spirax", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background: linear-gradient(to top, rgb(1, 26, 1), #3b6348d7);
+  text-align: center;
+  margin-top: 90px;
+  height: 1000px;
+}
+
+h1{
+    color: #c5fae1;
+
+}
+
+h2 {
+
+  font-family: "Spirax", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: #9effd2;
+  text-align: center;
+
+ }
+
+
+.menu a {
+    display: inline-block;
+    margin: 15px;
+    padding: 10px 20px;
+    background-color: #2f6d31e7;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+
+.menu a:hover {
+    background-color: #45a049;
+
+}
+
+form {
+    display: inline-block;
+    text-align: center;
+    background: #a8d8b8d7;
+    padding: 100px;
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #6edfb0;
+    color: rgb(0, 0, 0);
+
+}
+
+input, button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 8px;
+    color: #165018;
+    border-radius: 10px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+
+
+}
+
+th, td {
+    padding: 80px;
+
+
+}
+
